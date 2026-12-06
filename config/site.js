@@ -37,6 +37,11 @@ export const siteConfig = {
     x: "https://x.com/devahsanali",
     wellfound: "https://wellfound.com/u/m-ahsan-ali",
     crunchbase: "https://www.crunchbase.com/person/muhammad-ahsan-ali",
+    sessionize: "https://sessionize.com/muhammad-ahsan-ali",
+    connectively: "https://www.connectively.us/p/muhammad-ahsan-ali",
+    contra: "https://contra.com/muhammad_ahsaan_alii_30e5t2jm",
+    upwork: "https://www.upwork.com/freelancers/~01fdbf4d666123f17d",
+    arc: "https://arc.dev/@maali_",
   },
   paths: {
     home: "/",

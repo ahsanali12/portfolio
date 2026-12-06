@@ -34,7 +34,12 @@ export function GET() {
   lines.push(`GitHub: ${siteConfig.social.github}`);
   lines.push(`X: ${siteConfig.social.x}`);
   lines.push(`Wellfound: ${siteConfig.social.wellfound}`);
-  lines.push(`Crunchbase: ${siteConfig.social.crunchbase}`, "");
+  lines.push(`Crunchbase: ${siteConfig.social.crunchbase}`);
+  lines.push(`Sessionize (speaker profile): ${siteConfig.social.sessionize}`);
+  lines.push(`Connectively (expert page): ${siteConfig.social.connectively}`);
+  lines.push(`Contra: ${siteConfig.social.contra}`);
+  lines.push(`Upwork: ${siteConfig.social.upwork}`);
+  lines.push(`Arc.dev: ${siteConfig.social.arc}`, "");
 
   lines.push("## Profile", "");
   lines.push(
