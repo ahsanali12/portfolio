@@ -17,6 +17,7 @@
 - [AI-built app rescue](https://muhammadahsanali.vercel.app/services/ai-app-rescue): makes apps built with Lovable, Bolt, Cursor or Replit production-ready: security, data, performance, deployment.
 - [SaaS architecture & scaling](https://muhammadahsanali.vercel.app/services/saas-architecture): multi-tenant and multi-vendor platforms, performance, cost control.
 - [Laravel consultant & legacy PHP modernization](https://muhammadahsanali.vercel.app/services/legacy-modernization): code audits, staged upgrades without downtime, faster pages, lower server costs.
+- [Laravel upgrade service](https://muhammadahsanali.vercel.app/services/laravel-upgrade): fixed-price upgrades from Laravel 5.x-11 to Laravel 13 and PHP 8.3+, one major version at a time, tested and released in stages without downtime.
 - [Technical co-founder alternative](https://muhammadahsanali.vercel.app/services/technical-founder-partner): technical partner for non-technical founders: SaaS MVP scoping, stack choice, building, first developer hires.
 - [Academic mentorship](https://muhammadahsanali.vercel.app/mentorship): visiting faculty, workshops, curriculum advisory.
 

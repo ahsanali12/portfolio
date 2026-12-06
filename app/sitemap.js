@@ -4,11 +4,12 @@ import { siteConfig } from "@/config/site";
 // so search engines can trust these values.
 const routes = [
   { path: "", lastModified: "2026-11-23", priority: 1 },
-  { path: "/services", lastModified: "2026-11-23", priority: 0.9 },
+  { path: "/services", lastModified: "2026-12-07", priority: 0.9 },
   { path: "/services/fractional-cto", lastModified: "2026-11-28", priority: 0.9 },
   { path: "/services/ai-integration", lastModified: "2026-11-28", priority: 0.9 },
   { path: "/services/saas-architecture", lastModified: "2026-11-23", priority: 0.8 },
-  { path: "/services/legacy-modernization", lastModified: "2026-11-28", priority: 0.8 },
+  { path: "/services/legacy-modernization", lastModified: "2026-12-07", priority: 0.8 },
+  { path: "/services/laravel-upgrade", lastModified: "2026-12-07", priority: 0.9 },
   { path: "/services/ai-app-rescue", lastModified: "2026-11-28", priority: 0.9 },
   { path: "/services/technical-founder-partner", lastModified: "2026-11-28", priority: 0.8 },
   { path: "/case-studies", lastModified: "2026-11-23", priority: 0.9 },
