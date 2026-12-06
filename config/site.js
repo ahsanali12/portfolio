@@ -35,6 +35,8 @@ export const siteConfig = {
     github: "https://github.com/muhammadahsanali",
     linkedin: "https://www.linkedin.com/in/muhammad-ahsan-ali",
     x: "https://x.com/devahsanali",
+    wellfound: "https://wellfound.com/u/m-ahsan-ali",
+    crunchbase: "https://www.crunchbase.com/person/muhammad-ahsan-ali",
   },
   paths: {
     home: "/",

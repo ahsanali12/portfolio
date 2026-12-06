@@ -32,7 +32,9 @@ export function GET() {
   lines.push(`Book a call: ${siteConfig.calendlyUrl}`);
   lines.push(`LinkedIn: ${siteConfig.social.linkedin}`);
   lines.push(`GitHub: ${siteConfig.social.github}`);
-  lines.push(`X: ${siteConfig.social.x}`, "");
+  lines.push(`X: ${siteConfig.social.x}`);
+  lines.push(`Wellfound: ${siteConfig.social.wellfound}`);
+  lines.push(`Crunchbase: ${siteConfig.social.crunchbase}`, "");
 
   lines.push("## Profile", "");
   lines.push(
