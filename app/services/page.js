@@ -17,7 +17,7 @@ const services = [
 ];
 
 export const metadata = buildMetadata({
-  title: "Services: Fractional CTO, SaaS Architecture & AI Integration",
+  title: "Services: Fractional CTO, SaaS, AI & Laravel",
   description,
   path: "/services",
   keywords: ["fractional CTO services", "AI integration services", "RAG chatbot development", "SaaS architecture consulting"],

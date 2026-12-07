@@ -8,7 +8,7 @@ import { buildMetadata, webPageSchema, breadcrumbSchema, absoluteUrl, PERSON_ID 
 
 const path = "/production-readiness-score";
 const description =
-  "Free production-readiness check for web apps, including apps built with Lovable, Bolt or Cursor. Answer 15 questions and get a 0-100 score with prioritized fixes.";
+  "Free production-readiness check for web apps, including Lovable, Bolt or Cursor builds. Answer 15 questions, get a 0-100 score and prioritized fixes.";
 
 export const metadata = buildMetadata({
   title: "Production-Readiness Score: Free App Readiness Check",

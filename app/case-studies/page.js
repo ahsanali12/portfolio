@@ -8,7 +8,7 @@ const description =
   "Real results: legacy e-commerce modernization for ~1M users, a RAG AI support engine handling 85% of tier-1 queries, and AI workflows on multi-vendor SaaS.";
 
 export const metadata = buildMetadata({
-  title: "Case Studies: Platform Modernization, SaaS Scaling & Generative AI",
+  title: "Case Studies: Modernization, SaaS Scaling & AI",
   description,
   path: "/case-studies",
   keywords: ["software case studies", "AI case study", "RAG case study", "platform modernization case study"],
