@@ -1,9 +1,9 @@
 export const siteConfig = {
   name: "Muhammad Ahsan Ali",
-  title: "Muhammad Ahsan Ali | Fractional CTO & Software Rescue",
+  title: "Muhammad Ahsan Ali | Fractional CTO & Software Architect",
   jobTitle: "Fractional CTO & AI Engineering Leader",
   description:
-    "I fix slow, stuck or AI-built apps, upgrade legacy Laravel and make products scale. Fractional CTO and engineering leader, 12+ years, 100+ client projects.",
+    "Fractional CTO and software architect for products that outgrew how they were built: legacy modernization, AI apps to production, scaling. 100+ projects.",
   keywords: [
     "Fractional CTO",
     "Fractional CTO for startups",
