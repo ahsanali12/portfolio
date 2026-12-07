@@ -3,7 +3,7 @@ import { siteConfig } from "@/config/site";
 // Real last-changed date per page. Update a page's date when its content changes,
 // so search engines can trust these values.
 const routes = [
-  { path: "", lastModified: "2026-11-23", priority: 1 },
+  { path: "", lastModified: "2026-12-08", priority: 1 },
   { path: "/services", lastModified: "2026-12-07", priority: 0.9 },
   { path: "/services/fractional-cto", lastModified: "2026-11-28", priority: 0.9 },
   { path: "/services/ai-integration", lastModified: "2026-11-28", priority: 0.9 },
