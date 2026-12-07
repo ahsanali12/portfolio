@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { siteConfig } from "@/config/site";
 
 const navItems = [
@@ -18,6 +18,19 @@ const navItems = [
 export function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  // The floating mobile "Book a Call" button stays hidden over the hero, where it
+  // used to cover the page's own main button, and appears once the visitor scrolls past it.
+  const [showFloating, setShowFloating] = useState(false);
+  useEffect(() => {
+    const update = () => setShowFloating(window.scrollY > window.innerHeight * 0.8);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
 
   return (
     <>
@@ -90,6 +103,7 @@ export function Header() {
             href={siteConfig.calendlyUrl}
             target="_blank"
             rel="noreferrer"
+            data-cta="menu"
             className="bg-primary-container text-on-primary-container px-6 py-2.5 rounded-xl font-label-md text-label-md font-bold text-center mt-2"
           >
             Book a Call
@@ -101,7 +115,12 @@ export function Header() {
         href={siteConfig.calendlyUrl}
         target="_blank"
         rel="noreferrer"
-        className="xl:hidden fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 bg-primary text-on-primary px-5 py-3 rounded-xl font-label-md text-label-md font-bold shadow-[0_0_20px_rgba(173,198,255,0.4)]"
+        data-cta="floating"
+        aria-hidden={!showFloating}
+        tabIndex={showFloating ? 0 : -1}
+        className={`xl:hidden fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 bg-primary text-on-primary px-5 py-3 rounded-xl font-label-md text-label-md font-bold shadow-[0_0_20px_rgba(173,198,255,0.4)] transition-all duration-300 ${
+          showFloating ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
+        }`}
       >
         <span className="material-symbols-outlined text-[18px]">calendar_today</span>
         Book a Call
