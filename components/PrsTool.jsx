@@ -214,6 +214,7 @@ export function PrsTool() {
                 href={CALENDLY_URL}
                 target="_blank"
                 rel="noreferrer"
+                data-cta="tool-result"
                 className="bg-primary text-on-primary px-8 py-4 rounded-xl font-label-md text-label-md font-bold transition-all inline-flex items-center justify-center gap-2 hover:scale-105"
               >
                 Book a Free 30-Min Call
