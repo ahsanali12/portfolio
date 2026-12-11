@@ -15,7 +15,7 @@ export function Footer() {
             <div className="font-headline-md text-2xl text-on-surface">Muhammad Ahsan Ali</div>
           </div>
           <p className="font-body-md text-body-md text-on-surface-variant max-w-sm mb-8">
-            Software architect and engineering lead. I make AI-built and legacy web apps
+            Software architect and consultant: SaaS, Laravel, AI. I make AI-built and legacy web apps
             production-ready: secure, fast and safe to scale. 12+ years, 100+ client projects.
             MS Computer Science (NLP).
           </p>
