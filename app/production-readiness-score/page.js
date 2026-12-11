@@ -1,6 +1,7 @@
 import { LegacyMain } from "@/components/LegacyMain";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PrsTool } from "@/components/PrsTool";
+import { siteConfig } from "@/config/site";
 import { faqSchema } from "@/lib/faq";
 import { faqSection, ctaSection } from "@/lib/legacy-content";
 import { prsFaq } from "@/lib/prs";
@@ -64,6 +65,15 @@ export default function ProductionReadinessPage() {
             <p className="font-body-md text-on-surface-variant/80">
               Your answers stay in your browser. No sign-up, nothing stored.
             </p>
+            {siteConfig.checklistRepoUrl && (
+              <p className="font-body-md text-on-surface-variant/80 mt-3">
+                The checks and a few read-only scripts are open source:{" "}
+                <a href={siteConfig.checklistRepoUrl} target="_blank" rel="noopener" className="text-primary font-bold hover:underline">
+                  production-readiness-checklist on GitHub
+                </a>
+                .
+              </p>
+            )}
           </div>
         </section>
 
