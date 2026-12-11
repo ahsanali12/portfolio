@@ -52,6 +52,10 @@ export function BookingTracker() {
     const onClick = (e) => {
       const a = e.target.closest && e.target.closest('a[href*="calendly.com"]');
       if (a) tag(a, true);
+      const n = e.target.closest && e.target.closest("a[data-newsletter-link]");
+      if (n && typeof window.gtag === "function") {
+        window.gtag("event", "newsletter_click", { page_path: window.location.pathname, placement: n.dataset.newsletterLink });
+      }
     };
     document.addEventListener("click", onClick, true);
     document.addEventListener("auxclick", onClick, true);

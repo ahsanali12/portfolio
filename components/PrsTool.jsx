@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { prsCategories, prsQuestions, prsAnswers, prsBands } from "@/lib/prs";
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 
 const CALENDLY_URL = "https://calendly.com/devahsanali/30min";
 
@@ -13,6 +14,21 @@ const TONE = {
   error: { text: "text-error", bar: "bg-error", border: "border-error/40", bg: "bg-error/10" },
 };
 
+// Shareable report link: one digit (0/1/2) per question, in question order, in ?r=.
+// No database and no personal data: the link only holds the answers.
+function encodeAnswers(answers) {
+  return prsQuestions.map((q) => answers[q.id] ?? 0).join("");
+}
+
+function decodeAnswers(code) {
+  if (!code || code.length !== prsQuestions.length || /[^012]/.test(code)) return null;
+  return Object.fromEntries(prsQuestions.map((q, i) => [q.id, Number(code[i])]));
+}
+
+function track(name, params) {
+  if (typeof window !== "undefined" && typeof window.gtag === "function") window.gtag("event", name, params);
+}
+
 function toneFor(pct) {
   if (pct >= 80) return "secondary";
   if (pct >= 60) return "primary";
@@ -23,6 +39,17 @@ function toneFor(pct) {
 export function PrsTool() {
   const [answers, setAnswers] = useState({});
   const [showResult, setShowResult] = useState(false);
+  const [copied, setCopied] = useState(false);
+
+  // Open a shared report straight on its result.
+  useEffect(() => {
+    const shared = decodeAnswers(new URLSearchParams(window.location.search).get("r"));
+    if (shared) {
+      setAnswers(shared);
+      setShowResult(true);
+      requestAnimationFrame(() => document.getElementById("prs-result")?.scrollIntoView({ block: "start" }));
+    }
+  }, []);
 
   const answered = Object.keys(answers).length;
   const total = prsQuestions.length;
@@ -59,9 +86,23 @@ export function PrsTool() {
     requestAnimationFrame(() => document.getElementById("prs-result")?.scrollIntoView({ behavior: "smooth", block: "start" }));
   }
 
+  async function copyReportLink() {
+    const link = `${window.location.origin}${window.location.pathname}?r=${encodeAnswers(answers)}`;
+    try {
+      await navigator.clipboard.writeText(link);
+    } catch {
+      window.prompt("Copy this link to your report:", link);
+    }
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2500);
+    track("report_link_copy", { score: result.score });
+  }
+
   function reset() {
     setAnswers({});
     setShowResult(false);
+    setCopied(false);
+    if (window.location.search) window.history.replaceState(null, "", window.location.pathname);
     document.getElementById("prs-start")?.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
@@ -221,12 +262,23 @@ export function PrsTool() {
               </a>
               <button
                 type="button"
+                onClick={copyReportLink}
+                className="bg-transparent border border-outline/30 text-on-surface px-8 py-4 rounded-xl font-label-md text-label-md font-bold transition-all inline-flex items-center justify-center gap-2 hover:bg-white/10"
+              >
+                <span className="material-symbols-outlined text-[18px]">share</span>
+                {copied ? "Link copied" : "Copy link to your report"}
+              </button>
+              <button
+                type="button"
                 onClick={reset}
                 className="bg-transparent border border-outline/30 text-on-surface px-8 py-4 rounded-xl font-label-md text-label-md font-bold transition-all inline-flex items-center justify-center hover:bg-white/10"
               >
                 Start over
               </button>
             </div>
+          </div>
+          <div className="mt-10">
+            <NewsletterSignup placement="tool-result" compact />
           </div>
         </section>
       )}

@@ -30,6 +30,8 @@ export const siteConfig = {
   siteUrl: "https://muhammadahsanali.vercel.app",
   gaMeasurementId: "G-CNWFBMSWEJ",
   calendlyUrl: "https://calendly.com/devahsanali/30min",
+  // Rescue Files on Substack. Leave empty until the publication exists; the sign-up blocks stay hidden.
+  newsletterUrl: "",
   social: {
     github: "https://github.com/muhammadahsanali",
     linkedin: "https://www.linkedin.com/in/muhammad-ahsan-ali",
