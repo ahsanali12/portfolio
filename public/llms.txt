@@ -29,6 +29,7 @@
 - [Production-Readiness Score](https://muhammadahsanali.vercel.app/production-readiness-score): free 15-question check for web apps (including apps built with Lovable, Bolt or Cursor). Gives a 0-100 score across security, reliability, performance, release process and ownership, with prioritized fixes.
 
 ## Articles
+- [Rocket or Anything shutting down? How to export your app and keep it running](https://muhammadahsanali.vercel.app/blog/rocket-anything-shutdown-export-app)
 - [Laravel 8 upgrade cost: what it really takes (and why not to stop at 11)](https://muhammadahsanali.vercel.app/blog/laravel-upgrade-cost)
 - [My Lovable app breaks with real users: what to fix first](https://muhammadahsanali.vercel.app/blog/lovable-app-breaks-with-real-users)
 - [How to build a SaaS MVP as a non-technical founder](https://muhammadahsanali.vercel.app/blog/build-saas-mvp-non-technical-founder)
