@@ -31,7 +31,7 @@ export const siteConfig = {
   gaMeasurementId: "G-CNWFBMSWEJ",
   calendlyUrl: "https://calendly.com/devahsanali/30min",
   // Rescue Files on Substack. Leave empty until the publication exists; the sign-up blocks stay hidden.
-  newsletterUrl: "",
+  newsletterUrl: "https://devahsanali.substack.com",
   // Public checklist repo. Empty until it exists on GitHub; the link on the tool stays hidden.
   checklistRepoUrl: "https://github.com/MuhammadAhsanAli/production-readiness-checklist",
   social: {
@@ -45,6 +45,7 @@ export const siteConfig = {
     contra: "https://contra.com/muhammad_ahsaan_alii_30e5t2jm",
     upwork: "https://www.upwork.com/freelancers/~01fdbf4d666123f17d",
     arc: "https://arc.dev/@maali_",
+    substack: "https://devahsanali.substack.com",
   },
   paths: {
     home: "/",

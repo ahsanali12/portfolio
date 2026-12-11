@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { LegacyMain } from "@/components/LegacyMain";
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { blogPosts, blogSlugs } from "@/lib/blog-posts";
 import { getBlogPostHtml } from "@/lib/blog-html";
@@ -50,6 +51,9 @@ export default async function BlogPostPage({ params }) {
       />
       <div className="min-h-screen pt-20">
         <LegacyMain html={getBlogPostHtml(slug)} />
+        <div className="relative z-10 px-margin-mobile md:px-margin-desktop max-w-3xl mx-auto pb-section-gap">
+          <NewsletterSignup placement="article" />
+        </div>
       </div>
     </>
   );
