@@ -27,6 +27,7 @@
 
 ## Free tool
 - [Production-Readiness Score](https://muhammadahsanali.vercel.app/production-readiness-score): free 15-question check for web apps (including apps built with Lovable, Bolt or Cursor). Gives a 0-100 score across security, reliability, performance, release process and ownership, with prioritized fixes.
+- [Production-readiness checklist on GitHub](https://github.com/MuhammadAhsanAli/production-readiness-checklist): the same 15 checks as open source (MIT), plus read-only scripts for leaked secrets, Supabase Row Level Security and security headers.
 
 ## Articles
 - [Rocket or Anything shutting down? How to export your app and keep it running](https://muhammadahsanali.vercel.app/blog/rocket-anything-shutdown-export-app)

@@ -33,7 +33,7 @@ export const siteConfig = {
   // Rescue Files on Substack. Leave empty until the publication exists; the sign-up blocks stay hidden.
   newsletterUrl: "",
   // Public checklist repo. Empty until it exists on GitHub; the link on the tool stays hidden.
-  checklistRepoUrl: "",
+  checklistRepoUrl: "https://github.com/MuhammadAhsanAli/production-readiness-checklist",
   social: {
     github: "https://github.com/muhammadahsanali",
     linkedin: "https://www.linkedin.com/in/muhammad-ahsan-ali",
