@@ -15,7 +15,6 @@ export const siteConfig = {
     "AI chatbot development",
     "AI workflow automation",
     "n8n automation",
-    "NLP engineer",
     "SaaS architect",
     "multi-tenant SaaS architecture",
     "software architect",

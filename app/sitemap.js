@@ -27,7 +27,7 @@ const routes = [
   { path: "/production-readiness-score", lastModified: "2026-11-28", priority: 0.9 },
   { path: "/about", lastModified: "2026-12-11", priority: 0.8 },
   { path: "/contact", lastModified: "2026-11-23", priority: 0.7 },
-  { path: "/research", lastModified: "2026-11-23", priority: 0.6 },
+  { path: "/research", lastModified: "2026-12-11", priority: 0.6 },
   { path: "/mentorship", lastModified: "2026-11-23", priority: 0.6 },
 ];
 
