@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "Muhammad Ahsan Ali",
   title: "Muhammad Ahsan Ali | Software Architect & Engineering Lead",
-  jobTitle: "Fractional CTO & AI Engineering Leader",
+  jobTitle: "Software Architect & Engineering Lead",
   description:
     "I make AI-built and legacy web apps production-ready: secure, fast and safe to scale. Software architect and engineering lead, 12+ years, 100+ projects.",
   keywords: [

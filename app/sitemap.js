@@ -3,7 +3,7 @@ import { siteConfig } from "@/config/site";
 // Real last-changed date per page. Update a page's date when its content changes,
 // so search engines can trust these values.
 const routes = [
-  { path: "", lastModified: "2026-12-08", priority: 1 },
+  { path: "", lastModified: "2026-12-11", priority: 1 },
   { path: "/services", lastModified: "2026-12-07", priority: 0.9 },
   { path: "/services/fractional-cto", lastModified: "2026-11-28", priority: 0.9 },
   { path: "/services/ai-integration", lastModified: "2026-11-28", priority: 0.9 },
@@ -25,7 +25,7 @@ const routes = [
   { path: "/blog/rag-support-assistant-case-study", lastModified: "2026-12-07", priority: 0.7 },
   { path: "/blog/upgrade-legacy-php-without-downtime", lastModified: "2026-11-24", priority: 0.7 },
   { path: "/production-readiness-score", lastModified: "2026-11-28", priority: 0.9 },
-  { path: "/about", lastModified: "2026-11-23", priority: 0.8 },
+  { path: "/about", lastModified: "2026-12-11", priority: 0.8 },
   { path: "/contact", lastModified: "2026-11-23", priority: 0.7 },
   { path: "/research", lastModified: "2026-11-23", priority: 0.6 },
   { path: "/mentorship", lastModified: "2026-11-23", priority: 0.6 },

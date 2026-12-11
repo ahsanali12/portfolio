@@ -4,13 +4,13 @@ import { getPageMain } from "@/lib/legacy-content";
 import { buildMetadata, webPageSchema, breadcrumbSchema } from "@/lib/seo";
 
 const description =
-  "Muhammad Ahsan Ali: fractional CTO, software architect and AI engineering leader. 12+ years, 100+ client projects, MS CS (NLP), led teams of 10-12.";
+  "Muhammad Ahsan Ali: software architect and engineering lead. 12+ years, 100+ client projects, MS CS (NLP), led teams of 10-12.";
 
 export const metadata = buildMetadata({
-  title: "About: Fractional CTO, Software Architect & NLP Researcher",
+  title: "About: Software Architect & Engineering Lead",
   description,
   path: "/about",
-  keywords: ["about Muhammad Ahsan Ali", "engineering leader Karachi", "MS Computer Science NLP"],
+  keywords: ["about Muhammad Ahsan Ali", "software architect", "engineering lead", "MS Computer Science NLP"],
 });
 
 export default function AboutPage() {

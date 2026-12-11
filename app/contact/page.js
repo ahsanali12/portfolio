@@ -7,7 +7,7 @@ const description =
   "Book a free 30-minute call with Muhammad Ahsan Ali for fractional CTO support, an architecture review, technical due diligence or AI integration.";
 
 export const metadata = buildMetadata({
-  title: "Contact: Book a Fractional CTO or AI Consultation",
+  title: "Contact: Book a Free 30-Minute Call",
   description,
   path: "/contact",
   keywords: ["hire fractional CTO", "book AI consultation", "architecture review", "technical due diligence"],
