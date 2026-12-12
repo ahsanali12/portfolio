@@ -21,6 +21,8 @@
 - [Pre-pilot technical review for startups](https://muhammadahsanali.vercel.app/services/pre-pilot-technical-review): fixed-price review ($2,500-5,000) before a first pilot, enterprise customer or raise: security, data, scale, releases, costs, ranked fixes.
 - [Security review for vibe-coded apps](https://muhammadahsanali.vercel.app/services/vibe-coded-app-security-review): fixed-price security review ($2,500-5,000) for apps built with Lovable, Bolt, Cursor or Replit before enterprise customers: secrets, authorization, Supabase RLS, data handling.
 - [AI Readiness Review](https://muhammadahsanali.vercel.app/services/ai-readiness-review): fixed-price assessment ($3,500-7,500) of which AI use case is worth building and whether data, security, governance and costs can support it.
+- [AI agents & workflow automation](https://muhammadahsanali.vercel.app/services/ai-agents-workflow-automation): tool-calling agents, n8n and Python automation with guardrails and human approval steps. Builds from $8,000.
+- [Add AI to a legacy system](https://muhammadahsanali.vercel.app/services/ai-legacy-integration): AI for older Laravel/PHP apps without a rewrite: API layer, data cleanup, security, staged rollout. Builds from $8,000.
 - [Technical co-founder alternative](https://muhammadahsanali.vercel.app/services/technical-founder-partner): technical partner for non-technical founders: SaaS MVP scoping, stack choice, building, first developer hires.
 - [Academic mentorship](https://muhammadahsanali.vercel.app/mentorship): visiting faculty, workshops, curriculum advisory.
 
