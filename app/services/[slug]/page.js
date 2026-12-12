@@ -3,7 +3,7 @@ import { LegacyMain } from "@/components/LegacyMain";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { servicePages, serviceSlugs } from "@/lib/service-pages";
 import { getServicePageHtml } from "@/lib/service-page-html";
-import { buildMetadata, absoluteUrl, breadcrumbSchema, PERSON_ID } from "@/lib/seo";
+import { buildMetadata, absoluteUrl, breadcrumbSchema, PERSON_ID, AREA_SERVED } from "@/lib/seo";
 import { faqSchema } from "@/lib/faq";
 
 export const dynamicParams = false;
@@ -41,7 +41,7 @@ export default async function ServiceDetailPage({ params }) {
           description: p.description,
           url: absoluteUrl(path),
           provider: { "@id": PERSON_ID },
-          areaServed: ["United States", "Australia", "United Arab Emirates", "United Kingdom", "Worldwide"],
+          areaServed: AREA_SERVED,
           hasOfferCatalog: {
             "@type": "OfferCatalog",
             name: `${p.navTitle} deliverables`,
