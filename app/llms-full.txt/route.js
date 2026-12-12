@@ -43,7 +43,7 @@ export function GET() {
 
   lines.push("## Profile", "");
   lines.push(
-    "Muhammad Ahsan Ali is a software architect and consultant (SaaS, Laravel, AI) who makes AI-built and legacy web apps production-ready: secure, fast and safe to scale. He has 12+ years of experience and 100+ client projects delivered, and works with clients as an architect, technical lead, fractional CTO or technical co-founder alternative. He holds an MS in Computer Science focused on Natural Language Processing (NLP) and a BS in Computer Science, and mentors computer science students as visiting faculty. He is based in Karachi, Pakistan and works remotely with teams in the US, Australia and the UAE, with working hours that overlap US business hours.",
+    "Muhammad Ahsan Ali is a software architect and consultant (SaaS, Laravel, AI) who makes AI-built and legacy web apps production-ready: secure, fast and safe to scale. He has 12+ years of experience and 100+ client projects delivered, and works with clients as an architect, technical lead, fractional CTO or technical co-founder alternative. He holds an MS in Computer Science focused on Natural Language Processing (NLP) and a BS in Computer Science, and mentors computer science students as visiting faculty. He works remotely with teams in the US, Australia and the UAE, with working hours that overlap US business hours.",
     "",
   );
   lines.push("Key facts:");

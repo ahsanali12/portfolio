@@ -1,6 +1,6 @@
 # Muhammad Ahsan Ali
 
-> Software Architect & Consultant · SaaS, Laravel, AI. Makes AI-built and legacy web apps production-ready: secure, fast and safe to scale. 12+ years of experience and 100+ client projects delivered. MS Computer Science (NLP). Engagements: architecture and code reviews, Laravel upgrades, AI-built app rescue, SaaS scaling, fractional CTO retainers and a technical co-founder alternative for non-technical founders. Works remotely with teams in the US, Australia and the UAE (UTC+5). Visiting faculty and mentor for computer science students.
+> Software Architect & Consultant · SaaS, Laravel, AI. Makes AI-built and legacy web apps production-ready: secure, fast and safe to scale. 12+ years of experience and 100+ client projects delivered. MS Computer Science (NLP). Engagements: architecture and code reviews, Laravel upgrades, AI-built app rescue, SaaS scaling, fractional CTO retainers and a technical co-founder alternative for non-technical founders. Works remotely with teams in the US, Australia and the UAE. Visiting faculty and mentor for computer science students.
 
 ## Key facts
 - Led cross-functional teams of 10-12 twice with CTO-level responsibility.
