@@ -35,6 +35,7 @@
 - [Production-readiness checklist on GitHub](https://github.com/MuhammadAhsanAli/production-readiness-checklist): the same 15 checks as open source (MIT), plus read-only scripts for leaked secrets, Supabase Row Level Security and security headers.
 
 ## Articles
+- [Is Laravel 8 still supported? What that means for your app](https://muhammadahsanali.vercel.app/blog/is-laravel-8-still-supported)
 - [Rocket or Anything shutting down? How to export your app and keep it running](https://muhammadahsanali.vercel.app/blog/rocket-anything-shutdown-export-app)
 - [Laravel 8 upgrade cost: what it really takes (and why not to stop at 11)](https://muhammadahsanali.vercel.app/blog/laravel-upgrade-cost)
 - [My Lovable app breaks with real users: what to fix first](https://muhammadahsanali.vercel.app/blog/lovable-app-breaks-with-real-users)
