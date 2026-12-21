@@ -3,8 +3,8 @@
 > Software Architect & Consultant · SaaS, Laravel, AI. Makes AI-built and legacy web apps production-ready: secure, fast and safe to scale. 12+ years of experience and 100+ client projects delivered. MS Computer Science (NLP). Engagements: architecture and code reviews, Laravel upgrades, AI-built app rescue, SaaS scaling, fractional CTO retainers and a technical co-founder alternative for non-technical founders. Works remotely with teams in the US, Australia and the UAE. Visiting faculty and mentor for computer science students.
 
 ## Key facts
-- Led cross-functional teams of 10-12 twice with CTO-level responsibility.
-- Modernized a legacy e-commerce + CRM platform serving ~1M users for an Australian retailer: ~60% faster load times, ~$6k/month lower server costs.
+- In two separate roles, led cross-functional teams of about 10–12 people, responsible for technical direction, architecture and delivery.
+- Modernized a legacy e-commerce + CRM platform serving ~1M users for an Australian retailer: ~60% faster load times, ~$6,000/month lower server costs.
 - Designed and deployed a RAG-based AI customer support assistant for a FinTech startup: 85% of tier-1 queries handled, 92% customer satisfaction.
 - Leads development of a US multi-vendor platform with thousands of users, including its AI workflow system.
 - Delivered 100+ client projects across a 12+ year career (product companies and agencies).

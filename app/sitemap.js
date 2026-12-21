@@ -3,9 +3,9 @@ import { siteConfig } from "@/config/site";
 // Real last-changed date per page. Update a page's date when its content changes,
 // so search engines can trust these values.
 const routes = [
-  { path: "", lastModified: "2026-12-12", priority: 1 },
+  { path: "", lastModified: "2026-12-22", priority: 1 },
   { path: "/services", lastModified: "2026-12-21", priority: 0.9 },
-  { path: "/services/fractional-cto", lastModified: "2026-12-21", priority: 0.9 },
+  { path: "/services/fractional-cto", lastModified: "2026-12-22", priority: 0.9 },
   { path: "/services/ai-integration", lastModified: "2026-12-21", priority: 0.9 },
   { path: "/services/saas-architecture", lastModified: "2026-12-21", priority: 0.8 },
   { path: "/services/legacy-modernization", lastModified: "2026-12-17", priority: 0.8 },
@@ -30,7 +30,7 @@ const routes = [
   { path: "/blog/lovable-app-breaks-with-real-users", lastModified: "2026-12-12", priority: 0.7 },
   { path: "/blog/build-saas-mvp-non-technical-founder", lastModified: "2026-12-19", priority: 0.7 },
   { path: "/blog/technical-cofounder-vs-fractional-cto", lastModified: "2026-11-28", priority: 0.7 },
-  { path: "/blog/fractional-cto-cost", lastModified: "2026-12-07", priority: 0.7 },
+  { path: "/blog/fractional-cto-cost", lastModified: "2026-12-22", priority: 0.7 },
   { path: "/blog/rag-support-assistant-case-study", lastModified: "2026-12-07", priority: 0.7 },
   { path: "/blog/upgrade-legacy-php-without-downtime", lastModified: "2026-11-24", priority: 0.7 },
   { path: "/production-readiness-score", lastModified: "2026-11-28", priority: 0.9 },
