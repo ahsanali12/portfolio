@@ -50,6 +50,7 @@ export function Footer() {
                 )}
                 <Link className="text-sm text-on-surface-variant hover:text-secondary transition-all py-3 md:py-0" href="/mentorship">Mentorship</Link>
                 <Link className="text-sm text-on-surface-variant hover:text-secondary transition-all py-3 md:py-0" href="/contact">Contact</Link>
+                <Link className="text-sm text-on-surface-variant hover:text-secondary transition-all py-3 md:py-0" href="/privacy">Privacy</Link>
               </nav>
             </div>
           </div>

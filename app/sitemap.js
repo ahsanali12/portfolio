@@ -37,6 +37,7 @@ const routes = [
   { path: "/about", lastModified: "2026-12-12", priority: 0.8 },
   { path: "/contact", lastModified: "2026-11-23", priority: 0.7 },
   { path: "/research", lastModified: "2026-12-11", priority: 0.6 },
+  { path: "/privacy", lastModified: "2026-12-22", priority: 0.3 },
   { path: "/mentorship", lastModified: "2026-11-23", priority: 0.6 },
 ];
 
