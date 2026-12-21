@@ -3,7 +3,7 @@ import { buildMetadata, webPageSchema, breadcrumbSchema } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
 
 const description =
-  "What this site collects and why: Google Analytics, Vercel Analytics, Calendly and Substack. No forms, no accounts, and the readiness tool stores nothing.";
+  "How I handle the code, access and data clients share during reviews and projects, plus what this website collects (analytics, Calendly, Substack).";
 
 export const metadata = buildMetadata({
   title: "Privacy Policy",
@@ -17,11 +17,27 @@ const sections = [
   {
     h: "Who runs this site",
     p: [
-      "This is the personal website of Muhammad Ahsan Ali, a software architect and consultant. I'm responsible for the data described here.",
+      "This is the personal website of Muhammad Ahsan Ali, a software architect and consultant. I'm responsible for the data described here, both what this site collects and what clients share with me when we work together.",
     ],
   },
   {
-    h: "What I collect",
+    h: "Your code, access and data when we work together",
+    p: [
+      "Most of what a client shares with me isn't website data. It's source code, system access and sometimes production data. This is how I handle it.",
+    ],
+    list: [
+      ["Confidentiality", "I'm happy to sign your NDA before you share anything. Your code, data, architecture, plans and the fact that we work together stay confidential, and I don't name clients in public without written permission."],
+      ["Least access", "Reviews and audits need read-only access: a repository invite, a read-only database user or a hosting viewer role. I ask for write or admin access only when the work needs it, and only for as long as it needs it."],
+      ["Accounts in your name", "Access goes to accounts you control and can revoke at any time. Please don't send passwords or keys by email or chat. Invite me to the service, or use a password manager share or a one-time secret link."],
+      ["Production and personal data", "I work on copies, test data or masked data wherever possible. If I must touch real customer data, I take only what the task needs, don't download or keep copies longer than necessary, and never use it for anything else."],
+      ["AI tools", "I don't paste your code, data or documents into third-party AI tools without your agreement, and your data is never used to train models. If we agree to use an AI coding assistant, it's one with training on customer data turned off."],
+      ["Where things are kept", "Working copies stay on my encrypted, password-protected devices and your own systems. I don't move your data into my own cloud storage unless we agree it."],
+      ["When the work ends", "I hand back what belongs to you (code, documents, credentials I set up), you revoke my access, and I delete local copies of your code and data. I'll confirm in writing if you ask. Reports I wrote for you are yours."],
+      ["If something goes wrong", "If I learn that anything you shared may have been exposed, I tell you promptly, with what I know, so you can act."],
+    ],
+  },
+  {
+    h: "What this website collects",
     p: [
       "Very little. The site has no forms, no accounts and no comments. I don't sell or share personal data.",
     ],
@@ -36,13 +52,14 @@ const sections = [
   {
     h: "How long data is kept",
     p: [
-      "Analytics data is kept for the retention period set in Google Analytics and Vercel. Calendly and Substack keep your details until you ask for them to be deleted or you unsubscribe. If we've talked about a project, I keep our messages only as long as they're useful for that work.",
+      "Client code and data: until the engagement ends, then deleted as described above. Calls and messages about a project: only as long as they're useful for that work. Analytics data: the retention period set in Google Analytics and Vercel. Calendly and Substack keep your details until you ask for them to be deleted or you unsubscribe.",
     ],
   },
   {
     h: "Your choices and rights",
     p: [
-      "You can block analytics cookies in your browser or with a tracker-blocking extension, and the site still works fully. Depending on where you live (for example the UK or EU under GDPR), you can ask to see, correct or delete personal data I hold about you, or object to how it's used. Message me and I'll respond within 30 days.",
+      "Clients can ask at any time what I hold of theirs, and have it returned or deleted. If you need a data processing agreement (for example under UK or EU GDPR) because I'll touch personal data, I'm happy to sign one.",
+      "Website visitors can block analytics cookies in the browser or with a tracker-blocking extension, and the site still works fully. Depending on where you live, you can ask to see, correct or delete personal data I hold about you, or object to how it's used. Message me and I'll respond within 30 days.",
     ],
   },
   {
