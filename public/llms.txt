@@ -64,3 +64,7 @@
 - [LinkedIn](https://www.linkedin.com/in/muhammad-ahsan-ali)
 - [GitHub](https://github.com/muhammadahsanali)
 - [X](https://x.com/devahsanali)
+
+## Contact and policies
+- [Contact](https://muhammadahsanali.vercel.app/contact): book a call or send a project brief; replies within one business day.
+- [Privacy](https://muhammadahsanali.vercel.app/privacy): how client code, access and data are handled during engagements.
