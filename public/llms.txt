@@ -66,5 +66,5 @@
 - [X](https://x.com/devahsanali)
 
 ## Contact and policies
-- [Contact](https://muhammadahsanali.vercel.app/contact): book a call or send a project brief; replies within one business day.
+- [Contact](https://muhammadahsanali.vercel.app/contact): book a call or send a project brief.
 - [Privacy](https://muhammadahsanali.vercel.app/privacy): how client code, access and data are handled during engagements.
