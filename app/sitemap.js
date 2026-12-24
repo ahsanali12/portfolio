@@ -9,7 +9,7 @@ const routes = [
   { path: "/services/ai-integration", lastModified: "2026-12-23", priority: 0.9 },
   { path: "/services/saas-architecture", lastModified: "2026-12-23", priority: 0.8 },
   { path: "/services/legacy-modernization", lastModified: "2026-12-23", priority: 0.8 },
-  { path: "/services/laravel-upgrade", lastModified: "2026-12-23", priority: 0.9 },
+  { path: "/services/laravel-upgrade", lastModified: "2026-12-24", priority: 0.9 },
   { path: "/services/ai-app-rescue", lastModified: "2026-12-23", priority: 0.9 },
   { path: "/services/pre-pilot-technical-review", lastModified: "2026-12-23", priority: 0.9 },
   { path: "/services/vibe-coded-app-security-review", lastModified: "2026-12-23", priority: 0.9 },
