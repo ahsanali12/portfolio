@@ -31,7 +31,7 @@ const routes = [
   { path: "/blog/lovable-app-breaks-with-real-users", lastModified: "2026-12-23", priority: 0.7 },
   { path: "/blog/build-saas-mvp-non-technical-founder", lastModified: "2026-12-23", priority: 0.7 },
   { path: "/blog/technical-cofounder-vs-fractional-cto", lastModified: "2026-12-23", priority: 0.7 },
-  { path: "/blog/fractional-cto-cost", lastModified: "2026-12-22", priority: 0.7 },
+  { path: "/blog/fractional-cto-cost", lastModified: "2026-12-24", priority: 0.7 },
   { path: "/blog/rag-support-assistant-case-study", lastModified: "2026-12-23", priority: 0.7 },
   { path: "/blog/upgrade-legacy-php-without-downtime", lastModified: "2026-12-23", priority: 0.7 },
   { path: "/production-readiness-score", lastModified: "2026-11-28", priority: 0.9 },
