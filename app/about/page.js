@@ -1,7 +1,7 @@
 import { LegacyMain } from "@/components/LegacyMain";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getPageMain } from "@/lib/legacy-content";
-import { buildMetadata, webPageSchema, breadcrumbSchema } from "@/lib/seo";
+import { buildMetadata, webPageSchema, breadcrumbSchema, reviewSchema } from "@/lib/seo";
 
 const description =
   "Muhammad Ahsan Ali: software architect and consultant for SaaS, Laravel and AI. 12+ years, 100+ client projects, MS CS (NLP), led teams of 10-12.";
@@ -19,6 +19,7 @@ export default function AboutPage() {
   return (
     <>
       <JsonLd data={webPageSchema({ name: "About Muhammad Ahsan Ali", path: "/about", description, type: "AboutPage" })} />
+      <JsonLd data={reviewSchema()} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "About", path: "/about" }])} />
       <div className="min-h-screen pt-20">
         <LegacyMain html={html} />

@@ -128,7 +128,7 @@ export function PrsTool() {
         {prsCategories.map((c) => (
           <section key={c.id}>
             <div className="flex items-center gap-3 mb-4">
-              <span className="material-symbols-outlined text-primary">{c.icon}</span>
+              <span className="material-symbols-outlined text-primary" data-icon={c.icon} aria-hidden="true" />
               <h2 className="font-headline-md text-xl md:text-2xl text-on-surface">{c.label}</h2>
             </div>
             <div className="space-y-4">
@@ -180,7 +180,7 @@ export function PrsTool() {
           className="bg-primary text-on-primary px-8 py-4 rounded-xl font-label-md text-label-md font-bold transition-all inline-flex items-center gap-2 hover:scale-105 disabled:opacity-40 disabled:hover:scale-100 disabled:cursor-not-allowed"
         >
           See my score
-          <span className="material-symbols-outlined text-[20px]">arrow_forward</span>
+          <span className="material-symbols-outlined text-[20px]" data-icon="arrow_forward" aria-hidden="true" />
         </button>
         {!complete && (
           <span className="font-body-md text-on-surface-variant">Answer all {total} questions to see your score.</span>
@@ -209,7 +209,7 @@ export function PrsTool() {
                 return (
                   <div key={c.id} className="rounded-xl bg-white/5 p-4">
                     <div className="flex items-center gap-2 mb-2">
-                      <span className={`material-symbols-outlined text-[18px] ${t.text}`}>{c.icon}</span>
+                      <span className={`material-symbols-outlined text-[18px] ${t.text}`} data-icon={c.icon} aria-hidden="true" />
                       <span className="font-label-md text-xs text-on-surface">{c.label}</span>
                     </div>
                     <div className="h-2 rounded-[9999px] bg-white/10 overflow-hidden mb-1">
@@ -229,9 +229,7 @@ export function PrsTool() {
               <ol className="space-y-4">
                 {result.gaps.map((g, i) => (
                   <li key={g.id} className="glass-card rounded-2xl p-5 md:p-6 flex gap-4">
-                    <span className={`material-symbols-outlined shrink-0 ${g.value === 0 ? "text-error" : "text-tertiary"}`}>
-                      {g.value === 0 ? "warning" : "lightbulb"}
-                    </span>
+                    <span className={`material-symbols-outlined shrink-0 ${g.value === 0 ? "text-error" : "text-tertiary"}`} data-icon={g.value === 0 ? "warning" : "lightbulb"} aria-hidden="true" />
                     <div>
                       <div className="font-label-md text-xs uppercase tracking-widest text-on-surface-variant mb-1">
                         {i + 1}. {g.categoryLabel} · {g.value === 0 ? "Missing" : "Partly in place"}
@@ -265,7 +263,7 @@ export function PrsTool() {
                 onClick={copyReportLink}
                 className="bg-transparent border border-outline/30 text-on-surface px-8 py-4 rounded-xl font-label-md text-label-md font-bold transition-all inline-flex items-center justify-center gap-2 hover:bg-white/10"
               >
-                <span className="material-symbols-outlined text-[18px]">share</span>
+                <span className="material-symbols-outlined text-[18px]" data-icon="share" aria-hidden="true" />
                 {copied ? "Link copied" : "Copy link to your report"}
               </button>
               <button

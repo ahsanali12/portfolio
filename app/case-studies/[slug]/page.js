@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { caseStudies } from "@/lib/case-study-data";
 import { getPageMain } from "@/lib/legacy-content";
 import { buildMetadata, articleSchema, breadcrumbSchema } from "@/lib/seo";
+import { faqSchema } from "@/lib/faq";
 
 export const dynamicParams = false;
 
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }) {
     path: study.path,
     keywords: study.keywords,
     type: "article",
+    image: `/og/case-${slug}.jpg`,
   });
 }
 
@@ -39,6 +41,7 @@ export default async function CaseStudyDetailPage({ params }) {
           keywords: study.keywords,
           datePublished: study.datePublished,
           dateModified: study.dateModified,
+          image: `/og/case-${slug}.jpg`,
         })}
       />
       <JsonLd
@@ -48,6 +51,7 @@ export default async function CaseStudyDetailPage({ params }) {
           { name: study.title, path: study.path },
         ])}
       />
+      <JsonLd data={faqSchema(study.faq)} />
       <div className="min-h-screen pt-20">
         <LegacyMain html={getPageMain(study.file, { dateModified: study.dateModified })} />
       </div>

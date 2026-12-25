@@ -82,7 +82,7 @@ export function Header() {
           aria-label="Toggle navigation"
           onClick={() => setOpen((v) => !v)}
         >
-          <span className="material-symbols-outlined">{open ? "close" : "menu"}</span>
+          <span className="material-symbols-outlined" data-icon={open ? "close" : "menu"} aria-hidden="true" />
         </button>
 
       </div>
@@ -122,7 +122,7 @@ export function Header() {
           showFloating ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
         }`}
       >
-        <span className="material-symbols-outlined text-[18px]">calendar_today</span>
+        <span className="material-symbols-outlined text-[18px]" data-icon="calendar_today" aria-hidden="true" />
         Book a Call
       </a>
     </>

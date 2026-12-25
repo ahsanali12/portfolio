@@ -17,7 +17,7 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = blogPosts[slug];
   if (!p) return {};
-  return buildMetadata({ title: p.seoTitle, description: p.description, path: `/blog/${slug}`, keywords: p.keywords, type: "article" });
+  return buildMetadata({ title: p.seoTitle, description: p.description, path: `/blog/${slug}`, keywords: p.keywords, type: "article", image: `/og/${slug}.jpg` });
 }
 
 export default async function BlogPostPage({ params }) {
@@ -37,6 +37,7 @@ export default async function BlogPostPage({ params }) {
             keywords: p.keywords,
             datePublished: p.datePublished,
             dateModified: p.dateModified,
+            image: `/og/${slug}.jpg`,
           }),
           "@type": "BlogPosting",
         }}

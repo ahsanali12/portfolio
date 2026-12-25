@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
+import { clientRating } from "@/lib/testimonials";
 
 export function Footer() {
   return (
@@ -19,12 +20,16 @@ export function Footer() {
             production-ready: secure, fast and safe to scale. 12+ years, 100+ client projects.
             MS Computer Science (NLP).
           </p>
+          <Link href="/about#client-reviews" className="inline-flex items-center gap-2 text-sm text-on-surface-variant hover:text-secondary transition-all">
+            <span className="material-symbols-outlined text-[20px] text-[#f5b301]" style={{ fontVariationSettings: "'FILL' 1" }} data-icon="star" aria-hidden="true" />
+            <span><strong className="text-on-surface">{clientRating.value} out of 5</strong> average from {clientRating.count} client ratings</span>
+          </Link>
         </div>
 
         <div className="md:col-span-6 flex flex-col md:items-end justify-between mt-12 md:mt-0">
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-gutter gap-y-8 mb-12 md:mb-0 text-left md:text-right">
             <div className="space-y-2 md:space-y-4">
-              <h5 className="text-xs font-bold uppercase tracking-widest text-primary">Navigation</h5>
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">Navigation</p>
               <nav className="flex flex-col md:gap-2">
                 <Link className="text-sm text-on-surface-variant hover:text-secondary transition-all py-3 md:py-0" href="/about">About</Link>
                 <Link className="text-sm text-on-surface-variant hover:text-secondary transition-all py-3 md:py-0" href="/services">Services</Link>
@@ -34,7 +39,7 @@ export function Footer() {
               </nav>
             </div>
             <div className="space-y-2 md:space-y-4">
-              <h5 className="text-xs font-bold uppercase tracking-widest text-secondary">Connect</h5>
+              <p className="text-xs font-bold uppercase tracking-widest text-secondary">Connect</p>
               <nav className="flex flex-col md:gap-2">
                 <a className="text-sm text-on-surface-variant hover:text-secondary transition-all py-3 md:py-0" href={siteConfig.social.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
                 <a className="text-sm text-on-surface-variant hover:text-secondary transition-all py-3 md:py-0" href={siteConfig.social.github} target="_blank" rel="noreferrer">GitHub</a>
@@ -42,7 +47,7 @@ export function Footer() {
               </nav>
             </div>
             <div className="space-y-2 md:space-y-4">
-              <h5 className="text-xs font-bold uppercase tracking-widest text-tertiary">More</h5>
+              <p className="text-xs font-bold uppercase tracking-widest text-tertiary">More</p>
               <nav className="flex flex-col md:gap-2">
                 <Link className="text-sm text-on-surface-variant hover:text-secondary transition-all py-3 md:py-0" href="/production-readiness-score">Free Readiness Check</Link>
                 {siteConfig.newsletterUrl && (

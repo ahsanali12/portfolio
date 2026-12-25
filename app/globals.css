@@ -186,3 +186,8 @@ html {
     max-width: 100% !important;
   }
 }
+
+/* Icon names live in data-icon, not in the page text (see lib/polish-html.js). */
+.material-symbols-outlined[data-icon]::before {
+  content: attr(data-icon);
+}

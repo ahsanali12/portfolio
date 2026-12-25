@@ -2,22 +2,24 @@ import { LegacyMain } from "@/components/LegacyMain";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getPageMain } from "@/lib/legacy-content";
 import { buildMetadata, webPageSchema, breadcrumbSchema } from "@/lib/seo";
+import { faqSchema, researchFaq } from "@/lib/faq";
 
 const description =
-  "Notes from Muhammad Ahsan Ali, software architect and consultant (MS CS, NLP focus), on shipping LLM and RAG features that hold up in production.";
+  "Seven checks before an AI feature goes live: answer quality, data protection, wrong answers, cost and monitoring. By a software architect who ships RAG.";
 
 export const metadata = buildMetadata({
-  title: "Writing on AI in Production, LLMs and Software Architecture",
+  title: "Is Your AI Feature Ready for Production? 7 Checks",
   description,
   path: "/research",
-  keywords: ["LLM in production", "RAG in production", "LLM process automation", "software architecture"],
+  keywords: ["AI production readiness", "AI feature launch checklist", "LLM evaluation before production", "RAG in production"],
 });
 
 export default function ResearchPage() {
   return (
     <>
-      <JsonLd data={webPageSchema({ name: "Writing on AI in Production", path: "/research", description, type: "CollectionPage" })} />
+      <JsonLd data={webPageSchema({ name: "Is Your AI Feature Ready for Production?", path: "/research", description })} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Research", path: "/research" }])} />
+      <JsonLd data={faqSchema(researchFaq)} />
       <div className="min-h-screen pt-20">
         <LegacyMain html={getPageMain("reeserach.html")} />
       </div>

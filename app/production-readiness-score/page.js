@@ -4,6 +4,7 @@ import { PrsTool } from "@/components/PrsTool";
 import { siteConfig } from "@/config/site";
 import { faqSchema } from "@/lib/faq";
 import { faqSection, ctaSection } from "@/lib/legacy-content";
+import { polishHtml } from "@/lib/polish-html";
 import { prsFaq } from "@/lib/prs";
 import { buildMetadata, webPageSchema, breadcrumbSchema, absoluteUrl, PERSON_ID } from "@/lib/seo";
 
@@ -51,7 +52,7 @@ export default function ProductionReadinessPage() {
         <section className="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pt-16 pb-12">
           <div className="max-w-4xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-secondary/30 bg-secondary/10 text-secondary mb-6">
-              <span className="material-symbols-outlined text-[16px]">verified_user</span>
+              <span className="material-symbols-outlined text-[16px]" data-icon="verified_user" aria-hidden="true" />
               <span className="font-label-md text-label-md uppercase tracking-widest">Free tool · 3 minutes</span>
             </div>
             <h1 className="font-headline-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-6 leading-tight tracking-tighter">
@@ -85,10 +86,10 @@ export default function ProductionReadinessPage() {
       </div>
 
       <LegacyMain
-        html={`<main class="relative">${faqSection(prsFaq, "About the Production-Readiness Score")}${ctaSection(
+        html={polishHtml(`<main class="relative">${faqSection(prsFaq, "About the Production-Readiness Score")}${ctaSection(
           "Prefer an Expert Review?",
           "I review applications the way I would before taking responsibility for them in production, then give you a prioritized fix plan.",
-        )}</main>`}
+        )}</main>`)}
       />
     </>
   );

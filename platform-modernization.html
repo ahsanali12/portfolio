@@ -244,8 +244,7 @@
                                     data-icon="trending_down">trending_down</span>
                                 <div>
                                     <h4 class="font-headline-md text-[20px] text-on-surface">Rising Server Costs</h4>
-                                    <p class="font-body-md text-body-md text-on-surface-variant">Over-provisioned servers
-                                        individual modules meant bills kept growing while complaints and drop-offs went up.</p>
+                                    <p class="font-body-md text-body-md text-on-surface-variant">Server bills kept growing while complaints and drop-offs went up.</p>
                                 </div>
                             </li>
                         </ul>
@@ -349,11 +348,11 @@
                     <div class="flex flex-col gap-4">
                         <div class="flex items-center justify-between p-4 glass-card">
                             <span class="font-label-md text-label-md text-on-surface">Performance</span>
-                            <span class="text-secondary font-bold">+60%</span>
+                            <span class="text-secondary font-bold">~60% faster</span>
                         </div>
                         <div class="flex items-center justify-between p-4 glass-card">
                             <span class="font-label-md text-label-md text-on-surface">Server Cost</span>
-                            <span class="text-error font-bold">-$6k/mo</span>
+                            <span class="text-secondary font-bold">~$6k/mo lower</span>
                         </div>
                         <div class="flex items-center justify-between p-4 glass-card">
                             <span class="font-label-md text-label-md text-on-surface">Traffic Spikes</span>
@@ -362,46 +361,11 @@
                     </div>
                 </div>
                 <div class="lg:col-span-8">
-                    <div class="glass-card p-6 md:p-10 h-full min-h-[400px] flex flex-col gap-8 overflow-hidden">
-                        <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
-                            <h4 class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant">
-                                Throughput &amp; Scalability Comparison</h4>
-                            <div class="flex gap-4 text-[12px]">
-                                <span class="flex items-center gap-1"><span
-                                        class="w-3 h-3 bg-error rounded-full"></span> Legacy</span>
-                                <span class="flex items-center gap-1"><span
-                                        class="w-3 h-3 bg-primary rounded-full"></span> Modernized</span>
-                            </div>
-                        </div>
-                        <!-- Chart SVG Implementation -->
-                        <div class="flex-grow relative mt-4 w-full overflow-hidden">
-                            <svg class="w-full h-full" viewbox="0 0 800 300">
-                                <!-- Grid Lines -->
-                                <line stroke="rgba(255,255,255,0.05)" stroke-width="1" x1="0" x2="800" y1="250"
-                                    y2="250"></line>
-                                <line stroke="rgba(255,255,255,0.05)" stroke-width="1" x1="0" x2="800" y1="200"
-                                    y2="200"></line>
-                                <line stroke="rgba(255,255,255,0.05)" stroke-width="1" x1="0" x2="800" y1="150"
-                                    y2="150"></line>
-                                <line stroke="rgba(255,255,255,0.05)" stroke-width="1" x1="0" x2="800" y1="100"
-                                    y2="100"></line>
-                                <line stroke="rgba(255,255,255,0.05)" stroke-width="1" x1="0" x2="800" y1="50" y2="50">
-                                </line>
-                                <!-- Legacy Line -->
-                                <path d="M0,240 Q100,230 200,245 T400,235 T600,250 T800,242" fill="none"
-                                    stroke="#690005" stroke-dasharray="5,5" stroke-width="2"></path>
-                                <!-- Modern Line -->
-                                <path d="M0,240 Q100,210 200,180 T400,120 T600,60 T800,20" fill="none" stroke="#adc6ff"
-                                    stroke-linecap="round" stroke-width="4"></path>
-                                <!-- Points -->
-                                <circle class="animate-pulse" cx="800" cy="20" fill="#adc6ff" r="6"></circle>
-                            </svg>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Image Breakpoint -->
+            <div class="glass-card p-6 md:p-10 h-full overflow-x-auto"><table class="w-full text-left border-collapse min-w-[480px]"><thead><tr class="border-b border-white/10"><td class="p-4"></td><th scope="col" class="p-4 font-bold text-on-surface">Before</th><th scope="col" class="p-4 font-bold text-primary">After</th></tr></thead><tbody><tr class="border-b border-white/5 last:border-0"><th scope="row" class="p-4 font-bold text-on-surface align-top">Load times</th><td class="p-4 text-on-surface-variant align-top">Slow pages and queries</td><td class="p-4 text-on-surface align-top">About 60% faster</td></tr><tr class="border-b border-white/5 last:border-0"><th scope="row" class="p-4 font-bold text-on-surface align-top">Traffic spikes</th><td class="p-4 text-on-surface-variant align-top">Heavy processes took the server down</td><td class="p-4 text-on-surface align-top">No downtime</td></tr><tr class="border-b border-white/5 last:border-0"><th scope="row" class="p-4 font-bold text-on-surface align-top">Server bill</th><td class="p-4 text-on-surface-variant align-top">Rising</td><td class="p-4 text-on-surface align-top">About $6,000 a month lower</td></tr><tr class="border-b border-white/5 last:border-0"><th scope="row" class="p-4 font-bold text-on-surface align-top">Releases</th><td class="p-4 text-on-surface-variant align-top">Manual, no proper process</td><td class="p-4 text-on-surface align-top">Git workflow, code review and CI/CD</td></tr><tr class="border-b border-white/5 last:border-0"><th scope="row" class="p-4 font-bold text-on-surface align-top">Codebase</th><td class="p-4 text-on-surface-variant align-top">Outdated framework, PHP and MySQL</td><td class="p-4 text-on-surface align-top">Upgraded in stages and easier to change</td></tr></tbody></table></div>
+          </div>
+        </div>
+      </section>
+      <!-- Image Breakpoint -->
         <section class="w-full py-16">
             <div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop overflow-hidden rounded-xl">
                 <img alt="Legacy PHP e-commerce platform modernization architecture" class="w-full h-[500px] object-cover rounded-xl filter grayscale contrast-125 opacity-70 hover:opacity-100 transition-opacity duration-700"

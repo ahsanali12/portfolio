@@ -2,6 +2,7 @@ import { LegacyMain } from "@/components/LegacyMain";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getPageMain } from "@/lib/legacy-content";
 import { buildMetadata, webPageSchema, breadcrumbSchema } from "@/lib/seo";
+import { contactFaq, faqSchema } from "@/lib/faq";
 
 const description =
   "Book a free 30-minute call with Muhammad Ahsan Ali for fractional CTO support, an architecture review, technical due diligence or AI integration.";
@@ -18,6 +19,7 @@ export default function ContactPage() {
     <>
       <JsonLd data={webPageSchema({ name: "Contact Muhammad Ahsan Ali", path: "/contact", description, type: "ContactPage" })} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }])} />
+      <JsonLd data={faqSchema(contactFaq)} />
       <div className="min-h-screen pt-20">
         <LegacyMain html={getPageMain("contact.html")} />
       </div>

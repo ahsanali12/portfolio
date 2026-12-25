@@ -59,7 +59,7 @@ export function GET() {
   lines.push("- Technical founder partner: MVP planning and scoping, technical hiring, product validation for non-technical founders.");
   lines.push("- SaaS architecture: multi-tenant, API-first, scalable platforms and legacy system modernization.");
   lines.push("- AI & automation: generative AI, LLM and RAG integration, NLP, AI chatbots, workflow automation with n8n and Python.");
-  lines.push("- Academic mentorship: visiting faculty guidance, workshops, tech talks, curriculum advisory.");
+  lines.push("- Academic mentorship: visiting faculty guidance, project reviews, curriculum input.");
   lines.push(`Details: ${url("/services")}`, "");
 
   lines.push("## Service pages", "");

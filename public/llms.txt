@@ -26,7 +26,7 @@
 - [AI infrastructure for products](https://muhammadahsanali.vercel.app/services/ai-infrastructure): LLMOps for AI features in production: model routing, cost control, evaluations, monitoring, rate limits, data privacy.
 - [Technical due diligence for seed and Series A](https://muhammadahsanali.vercel.app/services/technical-due-diligence): fixed-price review ($2,500-5,000) of architecture, code, security, scalability, team and costs for founders or investors.
 - [Technical co-founder alternative](https://muhammadahsanali.vercel.app/services/technical-founder-partner): technical partner for non-technical founders: SaaS MVP scoping, stack choice, building, first developer hires.
-- [Academic mentorship](https://muhammadahsanali.vercel.app/mentorship): visiting faculty, workshops, curriculum advisory.
+- [Software engineering mentorship](https://muhammadahsanali.vercel.app/mentorship): seven skills engineers need for production work; visiting faculty, project reviews, curriculum input.
 
 ## Frequently asked questions
 - [What does a fractional CTO do, cost and when do you need one?](https://muhammadahsanali.vercel.app/#faq)
@@ -49,6 +49,7 @@
 - [Upgrading legacy PHP/Laravel without downtime: a playbook](https://muhammadahsanali.vercel.app/blog/upgrade-legacy-php-without-downtime)
 
 ## Client feedback
+- Average rating 4.8 out of 5 from 5 client ratings, shown with the reviews at https://muhammadahsanali.vercel.app/about#client-reviews
 - 8 approved testimonials from a retail CEO, a FinTech CTO, a UAE trading-platform founder, a software-studio CEO, an agency founder, a SaaS product manager, a former team member and a student (shown by role, no company names).
 
 ## Pages
@@ -57,7 +58,7 @@
 - [Generative AI support engine (case study)](https://muhammadahsanali.vercel.app/case-studies/gen-ai)
 - [Legacy platform modernization (case study)](https://muhammadahsanali.vercel.app/case-studies/platform-modernization)
 - [Multi-vendor SaaS platform (case study)](https://muhammadahsanali.vercel.app/case-studies/saas-scaling)
-- [Research](https://muhammadahsanali.vercel.app/research)
+- [Is your AI feature ready for production? 7 checks](https://muhammadahsanali.vercel.app/research)
 - [About](https://muhammadahsanali.vercel.app/about)
 - [Book a 30-min call](https://calendly.com/devahsanali/30min)
 

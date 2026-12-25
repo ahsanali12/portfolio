@@ -38,10 +38,12 @@ export function VisualEffects() {
     let mouseY = 0;
     let currentX = 0;
     let currentY = 0;
+    let raf = 0;
 
     const mouseMove = (e) => {
       mouseX = e.clientX;
       mouseY = e.clientY;
+      if (!raf) raf = requestAnimationFrame(updateParallax);
       if (cursorGlow) {
         cursorGlow.style.left = `${mouseX}px`;
         cursorGlow.style.top = `${mouseY}px`;
@@ -56,7 +58,7 @@ export function VisualEffects() {
     document.addEventListener("mousemove", mouseMove);
     document.addEventListener("mouseleave", mouseLeave);
 
-    let raf;
+    // Runs only until the orbs catch up with the pointer, then stops.
     const updateParallax = () => {
       currentX += (mouseX - currentX) * 0.05;
       currentY += (mouseY - currentY) * 0.05;
@@ -64,7 +66,8 @@ export function VisualEffects() {
       const moveY = (currentY / window.innerHeight - 0.5) * 45;
       if (orb1) orb1.style.transform = `translate(${moveX}px, ${moveY}px)`;
       if (orb2) orb2.style.transform = `translate(${-moveX * 0.8}px, ${-moveY * 0.8}px)`;
-      raf = requestAnimationFrame(updateParallax);
+      const settled = Math.abs(mouseX - currentX) < 0.5 && Math.abs(mouseY - currentY) < 0.5;
+      raf = settled ? 0 : requestAnimationFrame(updateParallax);
     };
     raf = requestAnimationFrame(updateParallax);
 

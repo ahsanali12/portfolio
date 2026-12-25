@@ -1,4 +1,5 @@
 import "./globals.css";
+import { Geist, Inter } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { GoogleAnalytics } from "@/components/seo/GoogleAnalytics";
 import { BookingTracker } from "@/components/seo/BookingTracker";
@@ -8,6 +9,10 @@ import { VisualEffects } from "@/components/layout/VisualEffects";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { organizationSchema, personSchema, websiteSchema } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
+
+// Served from our own domain, with a size-matched fallback so text doesn't move when they load.
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "swap" });
 
 // Only the icons the site uses (keep sorted). Add a name here when a new icon is used.
 const MATERIAL_ICONS =
@@ -56,14 +61,10 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="dark overflow-x-hidden">
+    <html lang="en" className={`dark overflow-x-hidden ${inter.variable} ${geist.variable}`}>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist:wght@400;500;600;700;800&display=swap"
-          rel="stylesheet"
-        />
         <link
           href={MATERIAL_SYMBOLS_URL}
           rel="stylesheet"

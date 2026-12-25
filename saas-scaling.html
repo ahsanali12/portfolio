@@ -201,7 +201,7 @@
                 </div>
                 <h1
                     class="font-headline-lg text-headline-lg-mobile md:text-display-lg md:font-display-lg text-on-surface mb-8 leading-tight">
-                    Scaling a Multi-Tenant SaaS Platform for <span class="text-secondary">Hyper-Growth</span>
+                    Scaling a Multi-Vendor SaaS Platform <span class="text-secondary">with AI Workflows</span>
                 </h1>
                 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
                     How I'm leading a US multi-vendor platform with thousands of users: an architecture where each vendor serves its own clients, an AI workflow system, and steady optimization as it grows.
@@ -261,15 +261,7 @@
                     <p class="text-on-surface-variant font-body-md mb-6">
                         Vendors and clients needed repetitive processes automated, without adding operational load as usage grew.
                     </p>
-                    <div class="mt-auto pt-8 border-t border-white/5">
-                        <div class="flex justify-between items-center text-on-surface-variant font-label-md mb-2">
-                            <span>Automation Need</span>
-                            <span>High</span>
-                        </div>
-                        <div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
-                            <div class="bg-error w-[85%] h-full"></div>
-                        </div>
-                    </div>
+                    
                 </div>
             </div>
         </section>
@@ -308,51 +300,11 @@
                             </div>
                         </div>
                     </div>
-                    <div
-                        class="relative bg-surface-container-lowest rounded-xl p-8 border border-white/5 h-[320px] w-full flex flex-col justify-between overflow-hidden">
-                        <!-- Legend -->
-                        <div class="flex justify-end gap-6 mb-4">
-                            <div
-                                class="flex items-center gap-2 text-[10px] font-label-md tracking-wider text-on-surface-variant">
-                                <span class="w-2 h-2 rounded-full bg-secondary"></span> LEGACY ARCH
-                            </div>
-                            <div
-                                class="flex items-center gap-2 text-[10px] font-label-md tracking-wider text-on-surface-variant">
-                                <span class="w-2 h-2 rounded-full bg-primary"></span> NEW SCALE ARCH
-                            </div>
-                        </div>
-                        <!-- SVG Graph -->
-                        <div class="flex-grow relative">
-                            <svg class="w-full h-full overflow-visible" preserveaspectratio="none"
-                                viewbox="0 0 100 100">
-                                <!-- Grid Lines -->
-                                <line opacity="0.1" stroke="white" stroke-width="0.1" x1="0" x2="100" y1="20" y2="20">
-                                </line>
-                                <line opacity="0.1" stroke="white" stroke-width="0.1" x1="0" x2="100" y1="50" y2="50">
-                                </line>
-                                <line opacity="0.1" stroke="white" stroke-width="0.1" x1="0" x2="100" y1="80" y2="80">
-                                </line>
-                                <!-- Legacy Path (Declining) -->
-                                <path class="chart-path-legacy" d="M 0 30 C 20 30, 40 40, 60 70 S 100 85, 100 90"
-                                    fill="none" stroke="#4cd7f6" stroke-width="2"></path>
-                                <!-- New Arch Path (Growing) -->
-                                <path class="chart-path-new" d="M 0 85 L 20 82 C 40 80, 60 20, 80 15 L 100 10"
-                                    fill="none" stroke="#adc6ff" stroke-width="2.5"></path>
-                            </svg>
-                        </div>
-                        <!-- X-Axis Labels -->
-                        <div class="flex justify-between items-center mt-6 pt-2 border-t border-white/5">
-                            <span class="text-[10px] text-on-surface-variant font-code-sm w-1/5 text-center">JAN</span>
-                            <span class="text-[10px] text-on-surface-variant font-code-sm w-1/5 text-center">FEB</span>
-                            <span class="text-[10px] text-on-surface-variant font-code-sm w-1/5 text-center">MAR</span>
-                            <span class="text-[10px] text-on-surface-variant font-code-sm w-1/5 text-center">APR</span>
-                            <span class="text-[10px] text-on-surface-variant font-code-sm w-1/5 text-center">MAY</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Deep Dive: Technical Implementation -->
+                    <ol class="space-y-4"><li class="bg-surface-container-lowest rounded-xl p-5 border border-white/5"><div class="font-bold text-on-surface mb-1">1. Separate</div><div class="text-on-surface-variant text-sm">Each vendor's data and permissions stay apart</div></li><li class="bg-surface-container-lowest rounded-xl p-5 border border-white/5"><div class="font-bold text-on-surface mb-1">2. Automate</div><div class="text-on-surface-variant text-sm">AI workflows take over repeated steps</div></li><li class="bg-surface-container-lowest rounded-xl p-5 border border-white/5"><div class="font-bold text-on-surface mb-1">3. Optimize</div><div class="text-on-surface-variant text-sm">Fix the slowest queries and processes first</div></li><li class="bg-surface-container-lowest rounded-xl p-5 border border-white/5"><div class="font-bold text-on-surface mb-1">4. Release</div><div class="text-on-surface-variant text-sm">Small changes that can be undone</div></li></ol>
+          </div>
+        </div>
+      </section>
+      <!-- Deep Dive: Technical Implementation -->
         <section class="pb-section-gap">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-20">
                 <div>
@@ -380,9 +332,7 @@
                         class="absolute inset-0 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
                         src="/images/img_19.webp" />
                     <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
-                    <div class="absolute bottom-6 left-6 right-6 p-4 glass-card rounded-lg">
-                        <span class="font-code-sm text-[12px] text-secondary">ARCH_VERSION_4.2.0-STABLE</span>
-                    </div>
+                    
                 </div>
             </div>
         </section>
