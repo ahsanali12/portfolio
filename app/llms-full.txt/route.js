@@ -64,7 +64,7 @@ export function GET() {
 
   lines.push("## Service pages", "");
   for (const [slug, p] of Object.entries(servicePages)) {
-    lines.push(`### ${p.title}`, `URL: ${url(`/services/${slug}`)}`, p.intro, "Deliverables:", ...p.deliverables.map((d) => `- ${d}`), "");
+    lines.push(`### ${p.title}`, `URL: ${url(`/services/${slug}`)}`, p.intro.replace(/\]\((\/[^)\s]*)\)/g, (_, path) => `](${url(path)})`), "Deliverables:", ...p.deliverables.map((d) => `- ${d}`), "");
     for (const f of p.faq) lines.push(`Q: ${f.q}`, `A: ${f.a}`, "");
   }
 
