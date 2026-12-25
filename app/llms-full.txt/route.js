@@ -21,7 +21,7 @@ Role: leading development (current role).
 What is being done: multi-vendor architecture with clean data separation; an AI workflow system that automates repetitive vendor and client processes; query and process optimization so performance holds as vendors and users are added; client requirements turned into shipped features.`,
   "gen-ai": `Client: FinTech startup whose support team could not keep up with ticket growth.
 Solution: a RAG-based (retrieval-augmented generation) AI support assistant grounded in the company's policy documents and live transaction data. Hybrid retrieval (keyword + semantic search), PII masking and safety guardrails, and an agent that checks internal APIs before answering. Stack included GPT-4o, LangChain and a vector database.
-Results: about 85% of tier-1 queries handled, about 92% customer satisfaction, 14,000+ tickets handled weekly, 65% lower support operating costs.`,
+Results: about 85% of tier-1 queries handled, about 92% customer satisfaction.`,
 };
 
 export function GET() {
