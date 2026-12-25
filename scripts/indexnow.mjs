@@ -14,8 +14,13 @@ if (isPostbuild && !(process.env.VERCEL && process.env.VERCEL_ENV === "productio
   process.exit(0);
 }
 
-const src = readFileSync(new URL("../app/sitemap.js", import.meta.url), "utf8");
+const src = readFileSync(new URL("../lib/page-dates.js", import.meta.url), "utf8");
 const routes = [...src.matchAll(/path:\s*"([^"]*)",\s*lastModified:\s*"([^"]+)"/g)].map(([, path, lastModified]) => ({ path, lastModified }));
+if (!routes.length) {
+  // The dates file moved or changed format: say so instead of reporting "nothing changed".
+  console.error("[indexnow] ERROR: no page dates found in lib/page-dates.js, nothing sent");
+  process.exit(isPostbuild ? 0 : 1);
+}
 const cutoff = Date.now() - 7 * 24 * 60 * 60 * 1000;
 const sendAll = process.env.INDEXNOW_ALL === "1";
 const urls = routes
