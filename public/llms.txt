@@ -1,9 +1,9 @@
 # Muhammad Ahsan Ali
 
-> Software Architect & Consultant · SaaS, Laravel, AI. Makes AI-built and legacy web apps production-ready: secure, fast and safe to scale. 12+ years of experience and 100+ client projects delivered. MS Computer Science (NLP). Engagements: architecture and code reviews, Laravel upgrades, AI-built app rescue, SaaS scaling, fractional CTO retainers and a technical co-founder alternative for non-technical founders. Works remotely with teams in the US, Australia and the UAE. Visiting faculty and mentor for computer science students.
+> Muhammad Ahsan Ali is a fractional CTO and software architect for startups and non-technical founders. He decides with founders what to build, what to fix and what to leave alone, then leads the work through to production. Expertise: SaaS and MVP development, Laravel, legacy modernization, AI integration, performance and security reviews of AI-built apps. 12+ years of experience and 100+ client projects. MS Computer Science (NLP). Engagements: architecture and code reviews, Laravel upgrades, AI-built app rescue, SaaS scaling, fractional CTO retainers and a technical co-founder alternative for non-technical founders. Works remotely with teams in the US, Australia and the UAE. Visiting faculty and mentor for computer science students.
 
 ## Key facts
-- In two separate roles, led cross-functional teams of about 10–12 people, responsible for technical direction, architecture and delivery.
+- Led three cross-functional teams of about 10–12 people, responsible for technical direction, architecture and delivery.
 - Modernized a legacy e-commerce + CRM platform serving ~1M users for an Australian retailer: ~60% faster load times, ~$6,000/month lower server costs.
 - Designed and deployed a RAG-based AI customer support assistant for a FinTech startup: 85% of tier-1 queries handled, 92% customer satisfaction.
 - Leads development of a US multi-vendor platform with thousands of users, including its AI workflow system.
@@ -12,17 +12,17 @@
 - Designed and built a trading platform and trading engine from scratch for a UAE client; business automation with n8n and Python.
 
 ## Services
-- [Fractional CTO](https://muhammadahsanali.vercel.app/services/fractional-cto): technology strategy, architecture, hiring, delivery ownership, due diligence.
+- [Fractional CTO for non-technical founders and startups](https://muhammadahsanali.vercel.app/services/fractional-cto): technology strategy, architecture, hiring, delivery ownership, due diligence.
 - [AI integration & RAG development](https://muhammadahsanali.vercel.app/services/ai-integration): AI agents, RAG chatbots, LLM features, guardrails, n8n/Python automation.
 - [AI-built app rescue](https://muhammadahsanali.vercel.app/services/ai-app-rescue): makes apps built with Lovable, Bolt, Cursor or Replit production-ready: security, data, performance, deployment.
 - [SaaS architecture & scaling](https://muhammadahsanali.vercel.app/services/saas-architecture): multi-tenant and multi-vendor platforms, performance, cost control.
 - [Laravel consultant & legacy PHP modernization](https://muhammadahsanali.vercel.app/services/legacy-modernization): code audits, staged upgrades without downtime, faster pages, lower server costs.
 - [Laravel upgrade service](https://muhammadahsanali.vercel.app/services/laravel-upgrade): fixed-price upgrades from Laravel 5.x-11 to Laravel 13 and PHP 8.3+, one major version at a time, tested and released in stages without downtime.
 - [Pre-pilot technical review for startups](https://muhammadahsanali.vercel.app/services/pre-pilot-technical-review): fixed-price review ($2,500-5,000) before a first pilot, enterprise customer or raise: security, data, scale, releases, costs, ranked fixes.
-- [Security review for vibe-coded apps](https://muhammadahsanali.vercel.app/services/vibe-coded-app-security-review): fixed-price security review ($2,500-5,000) for apps built with Lovable, Bolt, Cursor or Replit before enterprise customers: secrets, authorization, Supabase RLS, data handling.
+- [Security audit for Lovable, Bolt and Cursor apps](https://muhammadahsanali.vercel.app/services/vibe-coded-app-security-review): fixed-price security review ($2,500-5,000) for apps built with Lovable, Bolt, Cursor or Replit before enterprise customers: secrets, authorization, Supabase RLS, data handling.
 - [AI Readiness Review](https://muhammadahsanali.vercel.app/services/ai-readiness-review): fixed-price assessment ($3,500-7,500) of which AI use case is worth building and whether data, security, governance and costs can support it.
 - [AI agents & workflow automation](https://muhammadahsanali.vercel.app/services/ai-agents-workflow-automation): tool-calling agents, n8n and Python automation with guardrails and human approval steps. Builds from $8,000.
-- [Add AI to a legacy system](https://muhammadahsanali.vercel.app/services/ai-legacy-integration): AI for older Laravel/PHP apps without a rewrite: API layer, data cleanup, security, staged rollout. Builds from $8,000.
+- [Add AI to existing and legacy software](https://muhammadahsanali.vercel.app/services/ai-legacy-integration): AI for older Laravel/PHP apps without a rewrite: API layer, data cleanup, security, staged rollout. Builds from $8,000.
 - [AI infrastructure for products](https://muhammadahsanali.vercel.app/services/ai-infrastructure): LLMOps for AI features in production: model routing, cost control, evaluations, monitoring, rate limits, data privacy.
 - [Technical due diligence for seed and Series A](https://muhammadahsanali.vercel.app/services/technical-due-diligence): fixed-price review ($2,500-5,000) of architecture, code, security, scalability, team and costs for founders or investors.
 - [Technical co-founder alternative](https://muhammadahsanali.vercel.app/services/technical-founder-partner): technical partner for non-technical founders: SaaS MVP scoping, stack choice, building, first developer hires.

@@ -27,7 +27,7 @@ const sections = [
     icon: "engineering",
     h: "Who runs this site",
     p: [
-      "This is the personal website of Muhammad Ahsan Ali, a software architect and consultant. I'm responsible for the data described here, both what this site collects and what clients share with me when we work together.",
+      "This is the personal website of Muhammad Ahsan Ali, a fractional CTO and software architect. I'm responsible for the data described here, both what this site collects and what clients share with me when we work together.",
     ],
   },
   {

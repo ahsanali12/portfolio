@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 TEXT = {
     "eyebrow": "12+ YEARS · 100+ CLIENT PROJECTS",
     "name": ["Muhammad", "Ahsan Ali"],
-    "role": ["Software Architect", "& Consultant"],
+    "role": ["Fractional CTO", "& Software Architect"],
     "focus": "SaaS · Laravel · AI",
     "url": "muhammadahsanali.vercel.app",
 }

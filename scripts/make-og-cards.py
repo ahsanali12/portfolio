@@ -37,7 +37,7 @@ def card(slug, label, title):
     photo, mask = og.rounded_photo("public/images/muhammad-ahsan-ali.webp", 96, 96, 48)
     img.paste(photo, (70, 474), mask)
     d.text((190, 484), "Muhammad Ahsan Ali", font=ImageFont.truetype(og.BOLD, 30), fill=(240, 244, 255))
-    d.text((190, 528), "Software Architect & Consultant", font=ImageFont.truetype(og.REG, 24), fill=(173, 198, 255))
+    d.text((190, 528), "Fractional CTO & Software Architect", font=ImageFont.truetype(og.REG, 24), fill=(173, 198, 255))
     img.save(f"public/og/{slug}.jpg", quality=86, optimize=True)
 
 

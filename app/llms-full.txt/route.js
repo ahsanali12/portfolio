@@ -43,11 +43,11 @@ export function GET() {
 
   lines.push("## Profile", "");
   lines.push(
-    "Muhammad Ahsan Ali is a software architect and consultant (SaaS, Laravel, AI) who makes AI-built and legacy web apps production-ready: secure, fast and safe to scale. He has 12+ years of experience and 100+ client projects delivered, and works with clients as an architect, technical lead, fractional CTO or technical co-founder alternative. He holds an MS in Computer Science focused on Natural Language Processing (NLP) and a BS in Computer Science, and mentors computer science students as visiting faculty. He works remotely with teams in the US, Australia and the UAE, with working hours that overlap US business hours.",
+    "Muhammad Ahsan Ali is a fractional CTO and software architect for startups and non-technical founders. He decides with founders what to build, what to fix and what to leave alone, then leads the work through to production. Expertise: SaaS and MVP development, Laravel, legacy modernization, AI integration, performance and security reviews of AI-built apps. 12+ years of experience and 100+ client projects. He holds an MS in Computer Science focused on Natural Language Processing (NLP) and a BS in Computer Science, and mentors computer science students as visiting faculty. He works remotely with teams in the US, Australia and the UAE, with working hours that overlap US business hours.",
     "",
   );
   lines.push("Key facts:");
-  lines.push("- Led cross-functional teams of 10-12 twice with CTO-level responsibility.");
+  lines.push("- Led three cross-functional teams of about 10-12 people; as Technical Manager and Technical Lead, held CTO-level responsibility.");
   lines.push("- Delivered 100+ client projects across a 12+ year career, in product companies and agencies.");
   lines.push("- Technical Lead reporting to the CEO of a software studio; delivered 10+ client products.");
   lines.push("- Ran a ~12-person development department as Team Lead at a digital agency.");
