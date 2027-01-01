@@ -40,7 +40,9 @@ export function Header() {
           <img
             alt="Muhammad Ahsan Ali Logo"
             className="w-8 h-8 md:w-10 md:h-10 object-contain"
-            src="/favicon.png"
+            src="/images/logo-80.webp"
+            width="80"
+            height="80"
           />
           <span className="font-headline-md text-[20px] md:text-headline-md font-bold text-on-surface tracking-tighter whitespace-nowrap">
             Muhammad Ahsan Ali

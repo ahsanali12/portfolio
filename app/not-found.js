@@ -7,7 +7,7 @@ export const metadata = {
 
 export default function NotFound() {
   return (
-    <main className="min-h-screen pt-40 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+    <div className="min-h-screen pt-40 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
       <div className="glass-card p-12 md:p-20 rounded-[2rem] text-center">
         <h1 className="font-headline-lg text-headline-lg-mobile md:text-display-lg mb-4 leading-tight">Page Not Found</h1>
         <p className="text-on-surface-variant mb-10 max-w-xl mx-auto">
@@ -25,6 +25,6 @@ export default function NotFound() {
           </Link>
         </div>
       </div>
-    </main>
+    </div>
   );
 }

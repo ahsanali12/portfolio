@@ -2,6 +2,9 @@
 
 import { useEffect } from "react";
 
+// The layout already provides the page's one <main>, so the content's own <main> becomes a <div>.
+const withoutMain = (html) => html.replace(/<main\b/g, "<div").replace(/<\/main>/g, "</div>");
+
 export function LegacyMain({ html }) {
   useEffect(() => {
     const reveals = document.querySelectorAll(".reveal-up");
@@ -54,7 +57,7 @@ export function LegacyMain({ html }) {
 
   return (
     <div className="relative z-10 bg-gradient-mesh">
-      <div dangerouslySetInnerHTML={{ __html: html }} />
+      <div dangerouslySetInnerHTML={{ __html: withoutMain(html) }} />
     </div>
   );
 }

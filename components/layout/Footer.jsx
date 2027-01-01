@@ -11,7 +11,9 @@ export function Footer() {
             <img
               alt="Muhammad Ahsan Ali Logo"
               className="w-10 h-10 object-contain"
-              src="/favicon.png"
+              src="/images/logo-80.webp"
+            width="80"
+            height="80"
             />
             <div className="font-headline-md text-2xl text-on-surface">Muhammad Ahsan Ali</div>
           </div>
